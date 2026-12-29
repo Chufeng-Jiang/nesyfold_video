@@ -1,0 +1,100 @@
+{
+  "contradictions": [
+    {
+      "feature": "f594",
+      "dim_effects": {
+        "motion_smoothness": "inactive\u2192good",
+        "subject_consistency": "active\u2192poor",
+        "temporal_flickering": "active\u2192good"
+      },
+      "note": "opposite_quality"
+    },
+    {
+      "feature": "f194",
+      "dim_effects": {
+        "motion_smoothness": "active\u2192poor",
+        "temporal_flickering": "inactive\u2192good"
+      },
+      "note": "opposite_quality"
+    },
+    {
+      "feature": "f973",
+      "dim_effects": {
+        "motion_smoothness": "active\u2192poor",
+        "temporal_flickering": "inactive\u2192good"
+      },
+      "note": "opposite_quality"
+    },
+    {
+      "feature": "f806",
+      "dim_effects": {
+        "subject_consistency": "inactive\u2192good",
+        "temporal_flickering": "active\u2192poor"
+      },
+      "note": "opposite_quality"
+    },
+    {
+      "feature": "f94",
+      "dim_effects": {
+        "subject_consistency": "active\u2192good",
+        "temporal_flickering": "active\u2192poor"
+      },
+      "note": "opposite_quality"
+    }
+  ],
+  "consistent_good": [
+    {
+      "feature": "f946",
+      "dim_effects": {
+        "motion_smoothness": "active\u2192good",
+        "temporal_flickering": "active\u2192good"
+      }
+    },
+    {
+      "feature": "f491",
+      "dim_effects": {
+        "motion_smoothness": "active\u2192good",
+        "temporal_flickering": "active\u2192good"
+      }
+    },
+    {
+      "feature": "f138",
+      "dim_effects": {
+        "motion_smoothness": "active\u2192good",
+        "dynamics_degree": "active\u2192good"
+      }
+    }
+  ],
+  "consistent_poor": [
+    {
+      "feature": "f0",
+      "dim_effects": {
+        "motion_smoothness": "active\u2192poor",
+        "subject_consistency": "active\u2192poor",
+        "dynamics_degree": "active\u2192poor",
+        "temporal_flickering": "active\u2192poor"
+      }
+    },
+    {
+      "feature": "f62",
+      "dim_effects": {
+        "motion_smoothness": "inactive\u2192poor",
+        "subject_consistency": "inactive\u2192poor"
+      }
+    },
+    {
+      "feature": "f520",
+      "dim_effects": {
+        "motion_smoothness": "active\u2192poor",
+        "temporal_flickering": "active\u2192poor"
+      }
+    },
+    {
+      "feature": "f657",
+      "dim_effects": {
+        "subject_consistency": "inactive\u2192poor",
+        "temporal_flickering": "inactive\u2192poor"
+      }
+    }
+  ]
+}

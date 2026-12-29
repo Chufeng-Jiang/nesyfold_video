@@ -1,0 +1,83 @@
+{
+  "contradictions": [
+    {
+      "feature": "f594",
+      "dim_effects": {
+        "motion_smoothness": {
+          "quality": "good",
+          "active": false,
+          "feat_idx": "f594",
+          "sem_label": "vehicle35_accelerating13"
+        },
+        "subject_consistency": {
+          "quality": "poor",
+          "active": true,
+          "feat_idx": "f594",
+          "sem_label": "vehicle39_accelerating14"
+        }
+      },
+      "note": "opposite_quality"
+    }
+  ],
+  "consistent_good": [
+    {
+      "feature": "f138",
+      "dim_effects": {
+        "motion_smoothness": {
+          "quality": "good",
+          "active": true,
+          "feat_idx": "f138",
+          "sem_label": "animal10_water_scene2_drinking1"
+        },
+        "dynamics_degree": {
+          "quality": "good",
+          "active": true,
+          "feat_idx": "f138",
+          "sem_label": "animal6_water_scene4_drinking1"
+        }
+      }
+    }
+  ],
+  "consistent_poor": [
+    {
+      "feature": "f0",
+      "dim_effects": {
+        "motion_smoothness": {
+          "quality": "poor",
+          "active": true,
+          "feat_idx": "f0",
+          "sem_label": "vehicle1_animal1_accelerating1"
+        },
+        "subject_consistency": {
+          "quality": "poor",
+          "active": true,
+          "feat_idx": "f0",
+          "sem_label": "vehicle1_animal1_accelerating1"
+        },
+        "dynamics_degree": {
+          "quality": "poor",
+          "active": true,
+          "feat_idx": "f0",
+          "sem_label": "vehicle1_animal1_accelerating1"
+        }
+      }
+    },
+    {
+      "feature": "f62",
+      "dim_effects": {
+        "motion_smoothness": {
+          "quality": "poor",
+          "active": false,
+          "feat_idx": "f62",
+          "sem_label": "nature5_vehicle7_outdoor_place7"
+        },
+        "subject_consistency": {
+          "quality": "poor",
+          "active": false,
+          "feat_idx": "f62",
+          "sem_label": "nature8_vehicle8_outdoor_place7"
+        }
+      }
+    }
+  ]
+}

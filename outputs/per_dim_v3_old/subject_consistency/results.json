@@ -1,0 +1,20 @@
+{
+  "dimension": "subject_consistency",
+  "feature_version": "v3",
+  "feature_desc": "mean+temporal_diff (2048d)",
+  "best_mode": "alpha_gamma",
+  "best_ratio": 0.4,
+  "best_percentile": null,
+  "best_alpha": 1.0,
+  "best_gamma": 0.1,
+  "n_train": 1168,
+  "n_test": 272,
+  "n_features": 2048,
+  "n_rules": 77,
+  "accuracy": 0.7096,
+  "macro_f1": 0.6931,
+  "good_recall": 0.6311,
+  "poor_recall": 0.7574,
+  "good_prec": 0.6132,
+  "poor_prec": 0.7711
+}

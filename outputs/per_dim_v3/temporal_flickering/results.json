@@ -1,0 +1,20 @@
+{
+  "dimension": "temporal_flickering",
+  "feature_version": "v3",
+  "feature_desc": "mean+temporal_diff (2048d)",
+  "best_mode": "alpha_gamma",
+  "best_ratio": 0.2,
+  "best_percentile": null,
+  "best_alpha": 0.7,
+  "best_gamma": 0.4,
+  "n_train": 1184,
+  "n_test": 316,
+  "n_features": 1051,
+  "n_rules": 59,
+  "accuracy": 0.807,
+  "macro_f1": 0.803,
+  "good_recall": 0.814,
+  "poor_recall": 0.8021,
+  "good_prec": 0.7394,
+  "poor_prec": 0.8621
+}

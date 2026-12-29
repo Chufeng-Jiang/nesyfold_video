@@ -1,0 +1,3826 @@
+{
+  "0": {
+    "label": "vehicle1_animal1_accelerating1",
+    "concepts": [
+      [
+        "vehicle",
+        7
+      ],
+      [
+        "animal",
+        7
+      ],
+      [
+        "accelerating",
+        5
+      ]
+    ],
+    "prompts": [
+      "a truck accelerating to gain speed",
+      "a motorcycle gliding through a snowy field",
+      "a train accelerating to gain speed",
+      "a truck accelerating to gain speed",
+      "a horse running to join a herd of its kind"
+    ]
+  },
+  "1": {
+    "label": "vehicle2_outdoor_place1_winter_scene1",
+    "concepts": [
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "outdoor_place",
+        4
+      ],
+      [
+        "winter_scene",
+        3
+      ]
+    ],
+    "prompts": [
+      "a bicycle gliding through a snowy field",
+      "a motorcycle gliding through a snowy field",
+      "A tranquil tableau of in the serene courtyard, a centuries-old stone well stood as a symbol of a bygone era, its mossy stones bearing witness to the passage of time",
+      "a bird flying over a snowy forest",
+      "A tranquil tableau of a bench"
+    ]
+  },
+  "2": {
+    "label": "vehicle3_outdoor_place2_decelerating1",
+    "concepts": [
+      [
+        "vehicle",
+        8
+      ],
+      [
+        "outdoor_place",
+        2
+      ],
+      [
+        "decelerating",
+        2
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "an airplane soaring through a clear blue sky",
+      "a boat accelerating to gain speed",
+      "a motorcycle cruising along a coastal highway",
+      "a car slowing down to stop"
+    ]
+  },
+  "4": {
+    "label": "indoor_place1_estate1_shelves1",
+    "concepts": [
+      [
+        "indoor_place",
+        6
+      ],
+      [
+        "estate",
+        4
+      ],
+      [
+        "shelves",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "In a still frame, a vintage gas lantern, adorned with intricate details, gracing a historic cobblestone square",
+      "In a still frame, a vintage gas lantern, adorned with intricate details, gracing a historic cobblestone square",
+      "In a still frame, a pear",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves"
+    ]
+  },
+  "5": {
+    "label": "animal2_nature1_flying1",
+    "concepts": [
+      [
+        "animal",
+        5
+      ],
+      [
+        "nature",
+        5
+      ],
+      [
+        "flying",
+        3
+      ]
+    ],
+    "prompts": [
+      "a bear climbing a tree",
+      "a bird flying over a snowy forest",
+      "a bird flying over a snowy forest",
+      "an airplane accelerating to gain speed",
+      "In a still frame, amidst the cobblestone streets, an Art Nouveau lamppost stood tall"
+    ]
+  },
+  "6": {
+    "label": "architecture1_traffic1_outdoor_place3",
+    "concepts": [
+      [
+        "architecture",
+        4
+      ],
+      [
+        "traffic",
+        3
+      ],
+      [
+        "outdoor_place",
+        3
+      ]
+    ],
+    "prompts": [
+      "In a still frame, amidst the cobblestone streets, an Art Nouveau lamppost stood tall",
+      "In a still frame, amidst the cobblestone streets, an Art Nouveau lamppost stood tall",
+      "a car stuck in traffic during rush hour",
+      "indoor gymnasium, frozen in time",
+      "a bird soaring gracefully in the sky"
+    ]
+  },
+  "7": {
+    "label": "outdoor_place4_indoor_place2",
+    "concepts": [
+      [
+        "outdoor_place",
+        3
+      ],
+      [
+        "indoor_place",
+        2
+      ]
+    ],
+    "prompts": [
+      "a cat playing in park",
+      "A tranquil tableau of bedroom",
+      "In a still frame, a stop sign",
+      "A tranquil tableau of bathroom",
+      "an airplane accelerating to gain speed"
+    ]
+  },
+  "8": {
+    "label": "animal3_vehicle4_decelerating2",
+    "concepts": [
+      [
+        "animal",
+        6
+      ],
+      [
+        "vehicle",
+        6
+      ],
+      [
+        "decelerating",
+        6
+      ]
+    ],
+    "prompts": [
+      "an elephant taking a peaceful walk",
+      "an elephant running to join a herd of its kind",
+      "a truck slowing down to stop",
+      "an elephant taking a peaceful walk",
+      "a truck turning a corner"
+    ]
+  },
+  "9": {
+    "label": "animal4_nature2_outdoor_place5",
+    "concepts": [
+      [
+        "animal",
+        6
+      ],
+      [
+        "nature",
+        4
+      ],
+      [
+        "outdoor_place",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "A tranquil tableau of the old red barn stood weathered and iconic against the backdrop of the countryside",
+      "a zebra running to join a herd of its kind",
+      "A tranquil tableau of a bunch of grapes",
+      "A tranquil tableau of a vintage rocking chair was placed on the porch"
+    ]
+  },
+  "10": {
+    "label": "scene_static1_historic1_tranquility1",
+    "concepts": [
+      [
+        "scene_static",
+        3
+      ],
+      [
+        "historic",
+        3
+      ],
+      [
+        "tranquility",
+        3
+      ]
+    ],
+    "prompts": [
+      "In a still frame, a tranquil Japanese tea ceremony room, with tatami mats, a delicate tea set, and a bonsai tree in the corner",
+      "A tranquil tableau of the Stonehenge presented itself as an enigmatic puzzle, each colossal stone meticulously placed against the backdrop of tranquility",
+      "A tranquil tableau of a cup",
+      "A tranquil tableau of a cup",
+      "A tranquil tableau of the Stonehenge presented itself as an enigmatic puzzle, each colossal stone meticulously placed against the backdrop of tranquility"
+    ]
+  },
+  "16": {
+    "label": "historic2_outdoor_place6_architecture2",
+    "concepts": [
+      [
+        "historic",
+        6
+      ],
+      [
+        "outdoor_place",
+        6
+      ],
+      [
+        "architecture",
+        5
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of an ornate Victorian streetlamp standing on a cobblestone street corner, illuminating the empty night",
+      "A tranquil tableau of tower",
+      "A tranquil tableau of in the desolate beauty of the American Southwest, Chaco Canyon's ancient ruins whispered tales of an enigmatic civilization that once thrived amidst the arid landscapes",
+      "a train crossing over a tall bridge",
+      "In a still frame, a vintage gas lantern, adorned with intricate details, gracing a historic cobblestone square"
+    ]
+  },
+  "21": {
+    "label": "indoor_place3_estate2_shelves2",
+    "concepts": [
+      [
+        "indoor_place",
+        6
+      ],
+      [
+        "estate",
+        4
+      ],
+      [
+        "shelves",
+        4
+      ]
+    ],
+    "prompts": [
+      "a laptop, frozen in time",
+      "In a still frame, parking lot",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "a cow chewing cud while resting in a tranquil barn",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves"
+    ]
+  },
+  "24": {
+    "label": "scene_static2_indoor_place4_person1",
+    "concepts": [
+      [
+        "scene_static",
+        6
+      ],
+      [
+        "indoor_place",
+        5
+      ],
+      [
+        "person",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a bunch of grapes",
+      "In a still frame, amidst the hushed ambiance of the traditional tea room, a meticulously arranged tea set awaited, with porcelain cups, a bamboo whisk",
+      "In a still frame, amidst the hushed ambiance of the traditional tea room, a meticulously arranged tea set awaited, with porcelain cups, a bamboo whisk",
+      "a person giving a presentation to a room full of colleagues",
+      "A tranquil tableau of a bunch of grapes"
+    ]
+  },
+  "26": {
+    "label": "nature3_historic3_indoor_place5",
+    "concepts": [
+      [
+        "nature",
+        4
+      ],
+      [
+        "historic",
+        4
+      ],
+      [
+        "indoor_place",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "a person giving a presentation to a room full of colleagues",
+      "a laptop, frozen in time",
+      "A tranquil tableau of a bed",
+      "A tranquil tableau of a cup"
+    ]
+  },
+  "43": {
+    "label": "winter_scene2_nature4_animal5",
+    "concepts": [
+      [
+        "winter_scene",
+        6
+      ],
+      [
+        "nature",
+        5
+      ],
+      [
+        "animal",
+        4
+      ]
+    ],
+    "prompts": [
+      "a bird flying over a snowy forest",
+      "a bicycle gliding through a snowy field",
+      "a bird flying over a snowy forest",
+      "a person playing guitar",
+      "a bird flying over a snowy forest"
+    ]
+  },
+  "57": {
+    "label": "vehicle5_accelerating2_decelerating3",
+    "concepts": [
+      [
+        "vehicle",
+        10
+      ],
+      [
+        "accelerating",
+        6
+      ],
+      [
+        "decelerating",
+        4
+      ]
+    ],
+    "prompts": [
+      "a motorcycle cruising along a coastal highway",
+      "a train speeding down the tracks",
+      "a train accelerating to gain speed",
+      "a motorcycle accelerating to gain speed",
+      "a boat accelerating to gain speed"
+    ]
+  },
+  "60": {
+    "label": "vehicle6_accelerating3_animal6",
+    "concepts": [
+      [
+        "vehicle",
+        8
+      ],
+      [
+        "accelerating",
+        7
+      ],
+      [
+        "animal",
+        2
+      ]
+    ],
+    "prompts": [
+      "a train accelerating to gain speed",
+      "a motorcycle gliding through a snowy field",
+      "a motorcycle accelerating to gain speed",
+      "a bicycle accelerating to gain speed",
+      "a boat accelerating to gain speed"
+    ]
+  },
+  "62": {
+    "label": "nature5_vehicle7_outdoor_place7",
+    "concepts": [
+      [
+        "nature",
+        5
+      ],
+      [
+        "vehicle",
+        3
+      ],
+      [
+        "outdoor_place",
+        2
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "A tranquil tableau of in the serene courtyard, a centuries-old stone well stood as a symbol of a bygone era, its mossy stones bearing witness to the passage of time",
+      "a toilet, frozen in time",
+      "a bird soaring gracefully in the sky",
+      "a bird soaring gracefully in the sky"
+    ]
+  },
+  "71": {
+    "label": "animal7_winter_scene3_nature6",
+    "concepts": [
+      [
+        "animal",
+        7
+      ],
+      [
+        "winter_scene",
+        2
+      ],
+      [
+        "nature",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bird soaring gracefully in the sky",
+      "a bird flying over a snowy forest",
+      "a person walking in the snowstorm",
+      "a bird soaring gracefully in the sky",
+      "an airplane taking off"
+    ]
+  },
+  "73": {
+    "label": "nature7_vehicle8_food1",
+    "concepts": [
+      [
+        "nature",
+        4
+      ],
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "food",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "a motorcycle gliding through a snowy field",
+      "an airplane accelerating to gain speed",
+      "In a still frame, a pear",
+      "A tranquil tableau of an apple"
+    ]
+  },
+  "78": {
+    "label": "architecture3_historic4_outdoor_place8",
+    "concepts": [
+      [
+        "architecture",
+        7
+      ],
+      [
+        "historic",
+        6
+      ],
+      [
+        "outdoor_place",
+        4
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "A tranquil tableau of an ornate Victorian streetlamp standing on a cobblestone street corner, illuminating the empty night",
+      "A tranquil tableau of tower",
+      "A tranquil tableau of an ornate Victorian streetlamp standing on a cobblestone street corner, illuminating the empty night",
+      "A tranquil tableau of an ornate Victorian streetlamp standing on a cobblestone street corner, illuminating the empty night"
+    ]
+  },
+  "82": {
+    "label": "playing1_furniture1_nature8",
+    "concepts": [
+      [
+        "playing",
+        4
+      ],
+      [
+        "furniture",
+        3
+      ],
+      [
+        "nature",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of an exquisite mahogany dining table",
+      "a bicycle gliding through a snowy field",
+      "A tranquil tableau of an exquisite mahogany dining table",
+      "a person playing guitar",
+      "an airplane soaring through a clear blue sky"
+    ]
+  },
+  "87": {
+    "label": "vehicle9_water_scene1_nature9",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "water_scene",
+        4
+      ],
+      [
+        "nature",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "a boat sailing smoothly on a calm lake",
+      "In a still frame, parking lot",
+      "an airplane soaring through a clear blue sky",
+      "a boat sailing smoothly on a calm lake"
+    ]
+  },
+  "100": {
+    "label": "vehicle10_accelerating4_gliding1",
+    "concepts": [
+      [
+        "vehicle",
+        8
+      ],
+      [
+        "accelerating",
+        6
+      ],
+      [
+        "gliding",
+        2
+      ]
+    ],
+    "prompts": [
+      "a motorcycle accelerating to gain speed",
+      "a bird soaring gracefully in the sky",
+      "a bicycle accelerating to gain speed",
+      "a train speeding down the tracks",
+      "a motorcycle cruising along a coastal highway"
+    ]
+  },
+  "104": {
+    "label": "vehicle11_accelerating5_animal8",
+    "concepts": [
+      [
+        "vehicle",
+        8
+      ],
+      [
+        "accelerating",
+        4
+      ],
+      [
+        "animal",
+        2
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "an airplane taking off",
+      "an airplane accelerating to gain speed",
+      "a truck accelerating to gain speed",
+      "a bird flying over a snowy forest"
+    ]
+  },
+  "114": {
+    "label": "indoor_place6_furniture2_scene_static3",
+    "concepts": [
+      [
+        "indoor_place",
+        4
+      ],
+      [
+        "furniture",
+        3
+      ],
+      [
+        "scene_static",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of house",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "A tranquil tableau of a bench",
+      "In a still frame, a tranquil Japanese tea ceremony room, with tatami mats, a delicate tea set, and a bonsai tree in the corner"
+    ]
+  },
+  "116": {
+    "label": "nature10_animal9_flying2",
+    "concepts": [
+      [
+        "nature",
+        6
+      ],
+      [
+        "animal",
+        2
+      ],
+      [
+        "flying",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bird flying over a snowy forest",
+      "A tranquil tableau of in the serene courtyard, a centuries-old stone well stood as a symbol of a bygone era, its mossy stones bearing witness to the passage of time",
+      "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently",
+      "A tranquil tableau of a beautiful, handcrafted ceramic bowl",
+      "A tranquil tableau of bedroom"
+    ]
+  },
+  "134": {
+    "label": "vehicle12_accelerating6_outdoor_place9",
+    "concepts": [
+      [
+        "vehicle",
+        9
+      ],
+      [
+        "accelerating",
+        5
+      ],
+      [
+        "outdoor_place",
+        3
+      ]
+    ],
+    "prompts": [
+      "a train speeding down the tracks",
+      "a train accelerating to gain speed",
+      "an airplane landing smoothly on a runway",
+      "a motorcycle gliding through a snowy field",
+      "a motorcycle cruising along a coastal highway"
+    ]
+  },
+  "138": {
+    "label": "animal10_water_scene2_drinking1",
+    "concepts": [
+      [
+        "animal",
+        6
+      ],
+      [
+        "water_scene",
+        3
+      ],
+      [
+        "drinking",
+        2
+      ]
+    ],
+    "prompts": [
+      "a person swimming in ocean",
+      "a dog drinking water",
+      "a horse running to join a herd of its kind",
+      "a bicycle gliding through a snowy field",
+      "an airplane soaring through a clear blue sky"
+    ]
+  },
+  "139": {
+    "label": "person2_water_scene3_swimming1",
+    "concepts": [
+      [
+        "person",
+        6
+      ],
+      [
+        "water_scene",
+        5
+      ],
+      [
+        "swimming",
+        4
+      ]
+    ],
+    "prompts": [
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a boat sailing smoothly on a calm lake",
+      "a person swimming in ocean"
+    ]
+  },
+  "144": {
+    "label": "nature11_outdoor_place10_historic5",
+    "concepts": [
+      [
+        "nature",
+        10
+      ],
+      [
+        "outdoor_place",
+        5
+      ],
+      [
+        "historic",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of an apple",
+      "A tranquil tableau of in the desolate beauty of the American Southwest, Chaco Canyon's ancient ruins whispered tales of an enigmatic civilization that once thrived amidst the arid landscapes",
+      "a cat grooming itself meticulously with its tongue",
+      "A tranquil tableau of a bed",
+      "A tranquil tableau of in the Arizona desert, a massive stone bridge arched across a rugged canyon"
+    ]
+  },
+  "147": {
+    "label": "vehicle13_animal11_nature12",
+    "concepts": [
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "animal",
+        4
+      ],
+      [
+        "nature",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of bedroom",
+      "an airplane accelerating to gain speed",
+      "a bicycle slowing down to stop",
+      "a cat running happily",
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space"
+    ]
+  },
+  "163": {
+    "label": "architecture4_outdoor_place11_historic6",
+    "concepts": [
+      [
+        "architecture",
+        3
+      ],
+      [
+        "outdoor_place",
+        3
+      ],
+      [
+        "historic",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a vintage rocking chair was placed on the porch",
+      "A tranquil tableau of tower",
+      "In a still frame, a pear",
+      "In a still frame, courtyard",
+      "a person swimming in ocean"
+    ]
+  },
+  "170": {
+    "label": "architecture5_historic7_nature13",
+    "concepts": [
+      [
+        "architecture",
+        4
+      ],
+      [
+        "historic",
+        3
+      ],
+      [
+        "nature",
+        3
+      ]
+    ],
+    "prompts": [
+      "In a still frame, the ornate Victorian streetlamp stands solemnly, adorned with intricate ironwork and stained glass panels",
+      "In a still frame, the ornate Victorian streetlamp stands solemnly, adorned with intricate ironwork and stained glass panels",
+      "A tranquil tableau of an antique bowl",
+      "A tranquil tableau of a vintage rocking chair was placed on the porch",
+      "a bird flying over a snowy forest"
+    ]
+  },
+  "176": {
+    "label": "nature14_outdoor_place12_historic8",
+    "concepts": [
+      [
+        "nature",
+        7
+      ],
+      [
+        "outdoor_place",
+        4
+      ],
+      [
+        "historic",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of barn",
+      "A tranquil tableau of at the edge of the Arabian Desert, the ancient city of Petra beckoned with its enigmatic rock-carved façades",
+      "a bird building a nest from twigs and leaves",
+      "a bird building a nest from twigs and leaves",
+      "In a still frame, a pear"
+    ]
+  },
+  "179": {
+    "label": "vehicle14_nature15",
+    "concepts": [
+      [
+        "vehicle",
+        6
+      ],
+      [
+        "nature",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "an airplane taking off",
+      "A tranquil tableau of a cup",
+      "a boat sailing smoothly on a calm lake",
+      "a bird soaring gracefully in the sky"
+    ]
+  },
+  "180": {
+    "label": "vehicle15_water_scene4_animal12",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "water_scene",
+        4
+      ],
+      [
+        "animal",
+        4
+      ]
+    ],
+    "prompts": [
+      "a boat sailing smoothly on a calm lake",
+      "a bear catching a salmon in its powerful jaws",
+      "a bear catching a salmon in its powerful jaws",
+      "In a still frame, parking lot",
+      "A tranquil tableau of an apple"
+    ]
+  },
+  "186": {
+    "label": "vehicle16_animal13_playing2",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "animal",
+        4
+      ],
+      [
+        "playing",
+        4
+      ]
+    ],
+    "prompts": [
+      "a train speeding down the tracks",
+      "a motorcycle cruising along a coastal highway",
+      "a dog running happily",
+      "a person playing guitar",
+      "a person playing guitar"
+    ]
+  },
+  "189": {
+    "label": "playing3_person3_furniture3",
+    "concepts": [
+      [
+        "playing",
+        6
+      ],
+      [
+        "person",
+        3
+      ],
+      [
+        "furniture",
+        2
+      ]
+    ],
+    "prompts": [
+      "a person playing guitar",
+      "a person playing guitar",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "an elephant spraying itself with water using its trunk to cool down",
+      "a boat accelerating to gain speed"
+    ]
+  },
+  "192": {
+    "label": "animal14_outdoor_place13_scene_static4",
+    "concepts": [
+      [
+        "animal",
+        5
+      ],
+      [
+        "outdoor_place",
+        4
+      ],
+      [
+        "scene_static",
+        2
+      ]
+    ],
+    "prompts": [
+      "In a still frame, parking lot",
+      "In a still frame, amidst the hushed ambiance of the traditional tea room, a meticulously arranged tea set awaited, with porcelain cups, a bamboo whisk",
+      "a cow bending down to drink water from a river",
+      "A tranquil tableau of cliff",
+      "a bear sniffing the air for scents of food"
+    ]
+  },
+  "193": {
+    "label": "vehicle17_accelerating7_nature16",
+    "concepts": [
+      [
+        "vehicle",
+        9
+      ],
+      [
+        "accelerating",
+        5
+      ],
+      [
+        "nature",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bus accelerating to gain speed",
+      "a truck accelerating to gain speed",
+      "a bus accelerating to gain speed",
+      "a train accelerating to gain speed",
+      "a motorcycle gliding through a snowy field"
+    ]
+  },
+  "194": {
+    "label": "animal15_vehicle18_accelerating8",
+    "concepts": [
+      [
+        "animal",
+        4
+      ],
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "accelerating",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bear hunting for prey",
+      "A tranquil tableau of an apple",
+      "a boat accelerating to gain speed",
+      "a toilet, frozen in time",
+      "an airplane soaring through a clear blue sky"
+    ]
+  },
+  "196": {
+    "label": "nature17_animal16_object1",
+    "concepts": [
+      [
+        "nature",
+        4
+      ],
+      [
+        "animal",
+        3
+      ],
+      [
+        "object",
+        3
+      ]
+    ],
+    "prompts": [
+      "a bear climbing a tree",
+      "In a still frame, a pear",
+      "a toilet, frozen in time",
+      "In a still frame, in the picturesque square, a Gothic-style lamppost adorned with intricate stone carvings added a touch of medieval charm to the setting",
+      "a bear hunting for prey"
+    ]
+  },
+  "224": {
+    "label": "nature18_outdoor_place14_furniture4",
+    "concepts": [
+      [
+        "nature",
+        8
+      ],
+      [
+        "outdoor_place",
+        5
+      ],
+      [
+        "furniture",
+        4
+      ]
+    ],
+    "prompts": [
+      "a bird building a nest from twigs and leaves",
+      "A tranquil tableau of a vintage rocking chair was placed on the porch",
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently",
+      "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently"
+    ]
+  },
+  "232": {
+    "label": "animal17_running1_vehicle19",
+    "concepts": [
+      [
+        "animal",
+        20
+      ],
+      [
+        "running",
+        6
+      ],
+      [
+        "vehicle",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bird soaring gracefully in the sky",
+      "an airplane soaring through a clear blue sky",
+      "a giraffe running to join a herd of its kind",
+      "a bird soaring gracefully in the sky",
+      "a cow running to join a herd of its kind"
+    ]
+  },
+  "251": {
+    "label": "historic9_animal18_hunting1",
+    "concepts": [
+      [
+        "historic",
+        4
+      ],
+      [
+        "animal",
+        3
+      ],
+      [
+        "hunting",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "a laptop, frozen in time",
+      "a bicycle gliding through a snowy field",
+      "a bear hunting for prey",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm"
+    ]
+  },
+  "254": {
+    "label": "nature19_outdoor_place15_vehicle20",
+    "concepts": [
+      [
+        "nature",
+        4
+      ],
+      [
+        "outdoor_place",
+        3
+      ],
+      [
+        "vehicle",
+        2
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "a person giving a presentation to a room full of colleagues",
+      "A tranquil tableau of a peaceful orchid garden showcased a variety of delicate blooms",
+      "A tranquil tableau of in the desolate beauty of the American Southwest, Chaco Canyon's ancient ruins whispered tales of an enigmatic civilization that once thrived amidst the arid landscapes",
+      "In a still frame, a pear"
+    ]
+  },
+  "271": {
+    "label": "water_scene5_indoor_place7_vehicle21",
+    "concepts": [
+      [
+        "water_scene",
+        6
+      ],
+      [
+        "indoor_place",
+        4
+      ],
+      [
+        "vehicle",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a tranquil lakeside cabin nestled among tall pines, its reflection mirrored perfectly in the calm water",
+      "a motorcycle accelerating to gain speed",
+      "indoor gymnasium, frozen in time",
+      "a person swimming in ocean",
+      "a car slowing down to stop"
+    ]
+  },
+  "272": {
+    "label": "person4_walking1_winter_scene4",
+    "concepts": [
+      [
+        "person",
+        4
+      ],
+      [
+        "walking",
+        3
+      ],
+      [
+        "winter_scene",
+        3
+      ]
+    ],
+    "prompts": [
+      "a person walking in the snowstorm",
+      "a person walking in the snowstorm",
+      "a person walking in the snowstorm",
+      "A tranquil tableau of alley",
+      "A tranquil tableau of the phone booth was tucked away in a quiet alley"
+    ]
+  },
+  "287": {
+    "label": "historic10_animal19_hephaestus1",
+    "concepts": [
+      [
+        "historic",
+        14
+      ],
+      [
+        "animal",
+        3
+      ],
+      [
+        "hephaestus",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of an antique bowl",
+      "a bird soaring gracefully in the sky",
+      "a bird flying over a snowy forest",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "In a still frame, the Temple of Hephaestus, with its timeless Doric grace, stands stoically against the backdrop of a quiet Athens"
+    ]
+  },
+  "333": {
+    "label": "person5_swimming2_water_scene6",
+    "concepts": [
+      [
+        "person",
+        5
+      ],
+      [
+        "swimming",
+        5
+      ],
+      [
+        "water_scene",
+        5
+      ]
+    ],
+    "prompts": [
+      "a car accelerating to gain speed",
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a train accelerating to gain speed",
+      "a car slowing down to stop"
+    ]
+  },
+  "338": {
+    "label": "furniture5_person6_presenting1",
+    "concepts": [
+      [
+        "furniture",
+        2
+      ],
+      [
+        "person",
+        2
+      ],
+      [
+        "presenting",
+        2
+      ]
+    ],
+    "prompts": [
+      "a toilet, frozen in time",
+      "A tranquil tableau of a bed",
+      "a person giving a presentation to a room full of colleagues",
+      "A tranquil tableau of a bed",
+      "a cat playing in park"
+    ]
+  },
+  "350": {
+    "label": "nature20_outdoor_place16_furniture6",
+    "concepts": [
+      [
+        "nature",
+        11
+      ],
+      [
+        "outdoor_place",
+        5
+      ],
+      [
+        "furniture",
+        5
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently",
+      "A tranquil tableau of a cup",
+      "a person drinking coffee in a cafe",
+      "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently",
+      "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently"
+    ]
+  },
+  "354": {
+    "label": "architecture6_winter_scene5_outdoor_place17",
+    "concepts": [
+      [
+        "architecture",
+        4
+      ],
+      [
+        "winter_scene",
+        3
+      ],
+      [
+        "outdoor_place",
+        3
+      ]
+    ],
+    "prompts": [
+      "indoor gymnasium, frozen in time",
+      "In a still frame, in the heart of the old city, a row of ornate lantern-style streetlamps bathed the narrow alleyway in a warm, welcoming light",
+      "a motorcycle gliding through a snowy field",
+      "a truck accelerating to gain speed",
+      "A tranquil tableau of a cup"
+    ]
+  },
+  "357": {
+    "label": "historic11_food2_hephaestus2",
+    "concepts": [
+      [
+        "historic",
+        9
+      ],
+      [
+        "food",
+        4
+      ],
+      [
+        "hephaestus",
+        2
+      ]
+    ],
+    "prompts": [
+      "In a still frame, the Temple of Hephaestus, with its timeless Doric grace, stands stoically against the backdrop of a quiet Athens",
+      "A tranquil tableau of a bunch of grapes",
+      "A tranquil tableau of a bunch of grapes",
+      "In a still frame, the Parthenon's majestic Doric columns stand in serene solitude atop the Acropolis, framed by the tranquil Athenian landscape",
+      "A tranquil tableau of an apple"
+    ]
+  },
+  "389": {
+    "label": "animal20_person7_presenting2",
+    "concepts": [
+      [
+        "animal",
+        8
+      ],
+      [
+        "person",
+        4
+      ],
+      [
+        "presenting",
+        4
+      ]
+    ],
+    "prompts": [
+      "a person giving a presentation to a room full of colleagues",
+      "A tranquil tableau of barn",
+      "A tranquil tableau of the Stonehenge presented itself as an enigmatic puzzle, each colossal stone meticulously placed against the backdrop of tranquility",
+      "a person giving a presentation to a room full of colleagues",
+      "a cat running happily"
+    ]
+  },
+  "391": {
+    "label": "playing4_person8_vehicle22",
+    "concepts": [
+      [
+        "playing",
+        10
+      ],
+      [
+        "person",
+        5
+      ],
+      [
+        "vehicle",
+        2
+      ]
+    ],
+    "prompts": [
+      "a person playing guitar",
+      "a person playing guitar",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "a train speeding down the tracks",
+      "a person playing guitar"
+    ]
+  },
+  "394": {
+    "label": "vehicle23_object2_furniture7",
+    "concepts": [
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "object",
+        3
+      ],
+      [
+        "furniture",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a bowl on the kitchen counter",
+      "A tranquil tableau of a dining table",
+      "A tranquil tableau of a cup",
+      "a boat sailing smoothly on a calm lake",
+      "A tranquil tableau of a beautiful, handcrafted ceramic bowl"
+    ]
+  },
+  "415": {
+    "label": "vehicle24_decelerating4_outdoor_place18",
+    "concepts": [
+      [
+        "vehicle",
+        6
+      ],
+      [
+        "decelerating",
+        4
+      ],
+      [
+        "outdoor_place",
+        3
+      ]
+    ],
+    "prompts": [
+      "a car slowing down to stop",
+      "In a still frame, parking lot",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of a cup",
+      "a truck turning a corner"
+    ]
+  },
+  "421": {
+    "label": "indoor_place8_traffic2_furniture8",
+    "concepts": [
+      [
+        "indoor_place",
+        4
+      ],
+      [
+        "traffic",
+        3
+      ],
+      [
+        "furniture",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a bed",
+      "In a still frame, a pear",
+      "indoor gymnasium, frozen in time",
+      "In a still frame, the ornate Victorian streetlamp stands solemnly, adorned with intricate ironwork and stained glass panels",
+      "A tranquil tableau of an antique bowl"
+    ]
+  },
+  "430": {
+    "label": "object3_indoor_place9_winter_scene6",
+    "concepts": [
+      [
+        "object",
+        4
+      ],
+      [
+        "indoor_place",
+        4
+      ],
+      [
+        "winter_scene",
+        2
+      ]
+    ],
+    "prompts": [
+      "a boat sailing smoothly on a calm lake",
+      "A tranquil tableau of a cup",
+      "a bird soaring gracefully in the sky",
+      "A tranquil tableau of a bowl",
+      "A tranquil tableau of an antique bowl"
+    ]
+  },
+  "432": {
+    "label": "vehicle25_animal21_accelerating9",
+    "concepts": [
+      [
+        "vehicle",
+        3
+      ],
+      [
+        "animal",
+        2
+      ],
+      [
+        "accelerating",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bird soaring gracefully in the sky",
+      "an airplane soaring through a clear blue sky",
+      "A tranquil tableau of a chair",
+      "an airplane accelerating to gain speed",
+      "an airplane accelerating to gain speed"
+    ]
+  },
+  "451": {
+    "label": "furniture9_nature21_vehicle26",
+    "concepts": [
+      [
+        "furniture",
+        4
+      ],
+      [
+        "nature",
+        2
+      ],
+      [
+        "vehicle",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a bench",
+      "A tranquil tableau of a beautiful wrought-iron bench surrounded by blooming flowers",
+      "a car accelerating to gain speed",
+      "A tranquil tableau of a bench",
+      "A tranquil tableau of a bed"
+    ]
+  },
+  "457": {
+    "label": "vehicle27_animal22_water_scene7",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "animal",
+        3
+      ],
+      [
+        "water_scene",
+        3
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "a bird soaring gracefully in the sky",
+      "a bird soaring gracefully in the sky",
+      "an airplane accelerating to gain speed",
+      "A tranquil tableau of at the edge of the Arabian Desert, the ancient city of Petra beckoned with its enigmatic rock-carved façades"
+    ]
+  },
+  "469": {
+    "label": "vehicle28_animal23_architecture7",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "animal",
+        4
+      ],
+      [
+        "architecture",
+        3
+      ]
+    ],
+    "prompts": [
+      "a bird building a nest from twigs and leaves",
+      "an airplane taking off",
+      "an airplane accelerating to gain speed",
+      "an airplane taking off",
+      "a train accelerating to gain speed"
+    ]
+  },
+  "472": {
+    "label": "animal24_traffic3_vehicle29",
+    "concepts": [
+      [
+        "animal",
+        10
+      ],
+      [
+        "traffic",
+        9
+      ],
+      [
+        "vehicle",
+        4
+      ]
+    ],
+    "prompts": [
+      "an elephant running to join a herd of its kind",
+      "a bus stuck in traffic during rush hour",
+      "an elephant spraying itself with water using its trunk to cool down",
+      "an elephant spraying itself with water using its trunk to cool down",
+      "a truck stuck in traffic during rush hour"
+    ]
+  },
+  "473": {
+    "label": "indoor_place10_nature22_furniture10",
+    "concepts": [
+      [
+        "indoor_place",
+        4
+      ],
+      [
+        "nature",
+        4
+      ],
+      [
+        "furniture",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of indoor library",
+      "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently",
+      "a car turning a corner",
+      "indoor gymnasium, frozen in time",
+      "A tranquil tableau of a bench"
+    ]
+  },
+  "483": {
+    "label": "food3_architecture8_animal25",
+    "concepts": [
+      [
+        "food",
+        5
+      ],
+      [
+        "architecture",
+        2
+      ],
+      [
+        "animal",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour",
+      "A tranquil tableau of an apple",
+      "A tranquil tableau of an apple",
+      "a bear hunting for prey",
+      "A tranquil tableau of an apple"
+    ]
+  },
+  "491": {
+    "label": "vehicle30_accelerating10_animal26",
+    "concepts": [
+      [
+        "vehicle",
+        7
+      ],
+      [
+        "accelerating",
+        3
+      ],
+      [
+        "animal",
+        3
+      ]
+    ],
+    "prompts": [
+      "a motorcycle cruising along a coastal highway",
+      "an airplane soaring through a clear blue sky",
+      "a boat accelerating to gain speed",
+      "an airplane taking off",
+      "a train speeding down the tracks"
+    ]
+  },
+  "516": {
+    "label": "indoor_place11_winter_scene7_time1",
+    "concepts": [
+      [
+        "indoor_place",
+        3
+      ],
+      [
+        "winter_scene",
+        3
+      ],
+      [
+        "time",
+        3
+      ]
+    ],
+    "prompts": [
+      "indoor gymnasium, frozen in time",
+      "a car slowing down to stop",
+      "A tranquil tableau of cliff",
+      "a toilet, frozen in time",
+      "a toilet, frozen in time"
+    ]
+  },
+  "518": {
+    "label": "indoor_place12_estate3_shelves3",
+    "concepts": [
+      [
+        "indoor_place",
+        5
+      ],
+      [
+        "estate",
+        4
+      ],
+      [
+        "shelves",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "A tranquil tableau of an exquisite mahogany dining table",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves"
+    ]
+  },
+  "520": {
+    "label": "water_scene8_vehicle31_decelerating5",
+    "concepts": [
+      [
+        "water_scene",
+        7
+      ],
+      [
+        "vehicle",
+        6
+      ],
+      [
+        "decelerating",
+        4
+      ]
+    ],
+    "prompts": [
+      "a boat sailing smoothly on a calm lake",
+      "a person swimming in ocean",
+      "a boat sailing smoothly on a calm lake",
+      "A tranquil tableau of a tranquil lakeside cabin nestled among tall pines, its reflection mirrored perfectly in the calm water",
+      "a boat slowing down to stop"
+    ]
+  },
+  "543": {
+    "label": "indoor_place13_nature23_estate4",
+    "concepts": [
+      [
+        "indoor_place",
+        5
+      ],
+      [
+        "nature",
+        3
+      ],
+      [
+        "estate",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "a person swimming in ocean",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "an airplane soaring through a clear blue sky",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves"
+    ]
+  },
+  "544": {
+    "label": "vehicle32_traffic4_accelerating11",
+    "concepts": [
+      [
+        "vehicle",
+        7
+      ],
+      [
+        "traffic",
+        6
+      ],
+      [
+        "accelerating",
+        3
+      ]
+    ],
+    "prompts": [
+      "a bus stuck in traffic during rush hour",
+      "an airplane soaring through a clear blue sky",
+      "A tranquil tableau of the old red barn stood weathered and iconic against the backdrop of the countryside",
+      "a bus accelerating to gain speed",
+      "a truck turning a corner"
+    ]
+  },
+  "561": {
+    "label": "historic12_turning1_indoor_place14",
+    "concepts": [
+      [
+        "historic",
+        5
+      ],
+      [
+        "turning",
+        4
+      ],
+      [
+        "indoor_place",
+        3
+      ]
+    ],
+    "prompts": [
+      "a person playing guitar",
+      "In a still frame, within the historic library's reading room, rows of antique leather chairs and mahogany tables offered a serene haven for literary contemplation",
+      "A tranquil tableau of a bench",
+      "A tranquil tableau of the Parthenon stands resolute in its classical elegance, a timeless symbol of Athens' cultural legacy",
+      "A tranquil tableau of kitchen"
+    ]
+  },
+  "568": {
+    "label": "vehicle33_indoor_place15_accelerating12",
+    "concepts": [
+      [
+        "vehicle",
+        7
+      ],
+      [
+        "indoor_place",
+        6
+      ],
+      [
+        "accelerating",
+        6
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of indoor library",
+      "a boat accelerating to gain speed",
+      "A tranquil tableau of indoor library",
+      "a bus accelerating to gain speed",
+      "a car accelerating to gain speed"
+    ]
+  },
+  "573": {
+    "label": "animal27_decelerating6_food4",
+    "concepts": [
+      [
+        "animal",
+        2
+      ],
+      [
+        "decelerating",
+        2
+      ],
+      [
+        "food",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bird flying over a snowy forest",
+      "a boat slowing down to stop",
+      "A tranquil tableau of an apple",
+      "A tranquil tableau of a bench",
+      "In a still frame, a pear"
+    ]
+  },
+  "585": {
+    "label": "animal28_object4_water_scene9",
+    "concepts": [
+      [
+        "animal",
+        3
+      ],
+      [
+        "object",
+        2
+      ],
+      [
+        "water_scene",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a cup",
+      "a horse running to join a herd of its kind",
+      "A tranquil tableau of the Stonehenge presented itself as an enigmatic puzzle, each colossal stone meticulously placed against the backdrop of tranquility",
+      "A tranquil tableau of a chair",
+      "A tranquil tableau of tower"
+    ]
+  },
+  "589": {
+    "label": "animal29_vehicle34_gliding2",
+    "concepts": [
+      [
+        "animal",
+        13
+      ],
+      [
+        "vehicle",
+        3
+      ],
+      [
+        "gliding",
+        3
+      ]
+    ],
+    "prompts": [
+      "a motorcycle cruising along a coastal highway",
+      "a zebra running to join a herd of its kind",
+      "a cow bending down to drink water from a river",
+      "a sheep running to join a herd of its kind",
+      "a bear catching a salmon in its powerful jaws"
+    ]
+  },
+  "594": {
+    "label": "vehicle35_accelerating13",
+    "concepts": [
+      [
+        "vehicle",
+        8
+      ],
+      [
+        "accelerating",
+        3
+      ]
+    ],
+    "prompts": [
+      "a bird soaring gracefully in the sky",
+      "an airplane accelerating to gain speed",
+      "an airplane accelerating to gain speed",
+      "an airplane taking off",
+      "an airplane accelerating to gain speed"
+    ]
+  },
+  "607": {
+    "label": "nature24_outdoor_place19_historic13",
+    "concepts": [
+      [
+        "nature",
+        6
+      ],
+      [
+        "outdoor_place",
+        5
+      ],
+      [
+        "historic",
+        4
+      ]
+    ],
+    "prompts": [
+      "a motorcycle cruising along a coastal highway",
+      "a horse taking a peaceful walk",
+      "In a still frame, within the desolate desert, an oasis unfolded, characterized by the stoic presence of palm trees and a motionless, glassy pool of water",
+      "In a still frame, the Temple of Hephaestus, with its timeless Doric grace, stands stoically against the backdrop of a quiet Athens",
+      "A tranquil tableau of at the edge of the Arabian Desert, the ancient city of Petra beckoned with its enigmatic rock-carved façades"
+    ]
+  },
+  "615": {
+    "label": "vehicle36_accelerating14_decelerating7",
+    "concepts": [
+      [
+        "vehicle",
+        8
+      ],
+      [
+        "accelerating",
+        5
+      ],
+      [
+        "decelerating",
+        4
+      ]
+    ],
+    "prompts": [
+      "an airplane accelerating to gain speed",
+      "a motorcycle gliding through a snowy field",
+      "a car accelerating to gain speed",
+      "a car slowing down to stop",
+      "a car accelerating to gain speed"
+    ]
+  },
+  "624": {
+    "label": "object5_vehicle37_accelerating15",
+    "concepts": [
+      [
+        "object",
+        4
+      ],
+      [
+        "vehicle",
+        3
+      ],
+      [
+        "accelerating",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bus accelerating to gain speed",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "a truck accelerating to gain speed",
+      "In a still frame, a stop sign",
+      "a laptop, frozen in time"
+    ]
+  },
+  "626": {
+    "label": "vehicle38_accelerating16",
+    "concepts": [
+      [
+        "vehicle",
+        9
+      ],
+      [
+        "accelerating",
+        7
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "a car accelerating to gain speed",
+      "a boat accelerating to gain speed",
+      "a motorcycle accelerating to gain speed",
+      "a train accelerating to gain speed"
+    ]
+  },
+  "637": {
+    "label": "vehicle39_accelerating17_decelerating8",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "accelerating",
+        4
+      ],
+      [
+        "decelerating",
+        3
+      ]
+    ],
+    "prompts": [
+      "a truck accelerating to gain speed",
+      "a car slowing down to stop",
+      "a bicycle accelerating to gain speed",
+      "a bus accelerating to gain speed",
+      "a train accelerating to gain speed"
+    ]
+  },
+  "640": {
+    "label": "decelerating9_vehicle40_person9",
+    "concepts": [
+      [
+        "decelerating",
+        4
+      ],
+      [
+        "vehicle",
+        3
+      ],
+      [
+        "person",
+        3
+      ]
+    ],
+    "prompts": [
+      "a boat slowing down to stop",
+      "A tranquil tableau of a bowl",
+      "In a still frame, in the picturesque square, a Gothic-style lamppost adorned with intricate stone carvings added a touch of medieval charm to the setting",
+      "a person eating a burger",
+      "a cat running happily"
+    ]
+  },
+  "649": {
+    "label": "vehicle41_person10_winter_scene8",
+    "concepts": [
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "person",
+        3
+      ],
+      [
+        "winter_scene",
+        3
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "a person swimming in ocean",
+      "a person walking in the snowstorm",
+      "a bird flying over a snowy forest",
+      "a boat sailing smoothly on a calm lake"
+    ]
+  },
+  "650": {
+    "label": "vehicle42_person11_swimming3",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "person",
+        4
+      ],
+      [
+        "swimming",
+        4
+      ]
+    ],
+    "prompts": [
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a motorcycle turning a corner",
+      "a person swimming in ocean"
+    ]
+  },
+  "655": {
+    "label": "vehicle43_animal30_outdoor_place20",
+    "concepts": [
+      [
+        "vehicle",
+        7
+      ],
+      [
+        "animal",
+        5
+      ],
+      [
+        "outdoor_place",
+        4
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "a bicycle gliding through a snowy field",
+      "a sheep running to join a herd of its kind",
+      "a boat accelerating to gain speed",
+      "a bird soaring gracefully in the sky"
+    ]
+  },
+  "666": {
+    "label": "outdoor_place21_architecture9_animal31",
+    "concepts": [
+      [
+        "outdoor_place",
+        4
+      ],
+      [
+        "architecture",
+        4
+      ],
+      [
+        "animal",
+        3
+      ]
+    ],
+    "prompts": [
+      "In a still frame, in the heart of the old city, a row of ornate lantern-style streetlamps bathed the narrow alleyway in a warm, welcoming light",
+      "A tranquil tableau of a tranquil lakeside cabin nestled among tall pines, its reflection mirrored perfectly in the calm water",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "In a still frame, within the historic library's reading room, rows of antique leather chairs and mahogany tables offered a serene haven for literary contemplation",
+      "a person playing guitar"
+    ]
+  },
+  "669": {
+    "label": "decelerating10_winter_scene9_nature25",
+    "concepts": [
+      [
+        "decelerating",
+        3
+      ],
+      [
+        "winter_scene",
+        3
+      ],
+      [
+        "nature",
+        2
+      ]
+    ],
+    "prompts": [
+      "In a still frame, a stop sign",
+      "a horse galloping across an open field",
+      "a laptop, frozen in time",
+      "a person playing guitar",
+      "a laptop, frozen in time"
+    ]
+  },
+  "671": {
+    "label": "architecture10_food5_vehicle44",
+    "concepts": [
+      [
+        "architecture",
+        3
+      ],
+      [
+        "food",
+        2
+      ],
+      [
+        "vehicle",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a bunch of grapes",
+      "an airplane accelerating to gain speed",
+      "A tranquil tableau of bar",
+      "A tranquil tableau of tower",
+      "A tranquil tableau of a cup"
+    ]
+  },
+  "683": {
+    "label": "animal32_vehicle45_water_scene10",
+    "concepts": [
+      [
+        "animal",
+        7
+      ],
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "water_scene",
+        4
+      ]
+    ],
+    "prompts": [
+      "a bear hunting for prey",
+      "a bear hunting for prey",
+      "a sheep running to join a herd of its kind",
+      "a bicycle gliding through a snowy field",
+      "a bicycle accelerating to gain speed"
+    ]
+  },
+  "686": {
+    "label": "water_scene11_vehicle46_person12",
+    "concepts": [
+      [
+        "water_scene",
+        5
+      ],
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "person",
+        3
+      ]
+    ],
+    "prompts": [
+      "a person swimming in ocean",
+      "a truck accelerating to gain speed",
+      "a motorcycle turning a corner",
+      "a bird soaring gracefully in the sky",
+      "a person swimming in ocean"
+    ]
+  },
+  "691": {
+    "label": "vehicle47_water_scene12_gliding3",
+    "concepts": [
+      [
+        "vehicle",
+        6
+      ],
+      [
+        "water_scene",
+        4
+      ],
+      [
+        "gliding",
+        4
+      ]
+    ],
+    "prompts": [
+      "a boat accelerating to gain speed",
+      "a bear catching a salmon in its powerful jaws",
+      "a person swimming in ocean",
+      "a motorcycle cruising along a coastal highway",
+      "a person swimming in ocean"
+    ]
+  },
+  "693": {
+    "label": "vehicle48_accelerating18_water_scene13",
+    "concepts": [
+      [
+        "vehicle",
+        6
+      ],
+      [
+        "accelerating",
+        4
+      ],
+      [
+        "water_scene",
+        3
+      ]
+    ],
+    "prompts": [
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a motorcycle accelerating to gain speed",
+      "a truck accelerating to gain speed",
+      "a toilet, frozen in time"
+    ]
+  },
+  "695": {
+    "label": "animal33_vehicle49_accelerating19",
+    "concepts": [
+      [
+        "animal",
+        5
+      ],
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "accelerating",
+        3
+      ]
+    ],
+    "prompts": [
+      "a laptop, frozen in time",
+      "a bird flying over a snowy forest",
+      "an airplane accelerating to gain speed",
+      "an airplane soaring through a clear blue sky",
+      "a bird soaring gracefully in the sky"
+    ]
+  },
+  "701": {
+    "label": "nature26_water_scene14_architecture11",
+    "concepts": [
+      [
+        "nature",
+        10
+      ],
+      [
+        "water_scene",
+        6
+      ],
+      [
+        "architecture",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the heart of the Utah desert, a massive sandstone arch spanned the horizon",
+      "an airplane soaring through a clear blue sky",
+      "a laptop, frozen in time",
+      "A tranquil tableau of the old red barn stood weathered and iconic against the backdrop of the countryside",
+      "static view on a desert scene with an oasis, palm trees, and a clear, calm pool of water"
+    ]
+  },
+  "715": {
+    "label": "vehicle50_water_scene15_person13",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "water_scene",
+        4
+      ],
+      [
+        "person",
+        3
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a truck accelerating to gain speed",
+      "a boat sailing smoothly on a calm lake"
+    ]
+  },
+  "717": {
+    "label": "vehicle51_accelerating20_traffic5",
+    "concepts": [
+      [
+        "vehicle",
+        7
+      ],
+      [
+        "accelerating",
+        3
+      ],
+      [
+        "traffic",
+        3
+      ]
+    ],
+    "prompts": [
+      "a train speeding down the tracks",
+      "an airplane soaring through a clear blue sky",
+      "a bus stuck in traffic during rush hour",
+      "A tranquil tableau of indoor library",
+      "a train crossing over a tall bridge"
+    ]
+  },
+  "729": {
+    "label": "water_scene16_nature27_object6",
+    "concepts": [
+      [
+        "water_scene",
+        6
+      ],
+      [
+        "nature",
+        5
+      ],
+      [
+        "object",
+        2
+      ]
+    ],
+    "prompts": [
+      "a toilet, frozen in time",
+      "A tranquil tableau of a beautiful, handcrafted ceramic bowl",
+      "a bear hunting for prey",
+      "static view on a desert scene with an oasis, palm trees, and a clear, calm pool of water",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm"
+    ]
+  },
+  "731": {
+    "label": "water_scene17_nature28_outdoor_place22",
+    "concepts": [
+      [
+        "water_scene",
+        11
+      ],
+      [
+        "nature",
+        6
+      ],
+      [
+        "outdoor_place",
+        5
+      ]
+    ],
+    "prompts": [
+      "In a still frame, a tranquil pond was fringed by weeping cherry trees, their blossoms drifting lazily onto the glassy surface",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of a picturesque barn was painted a warm shade of red and nestled in a picturesque meadow",
+      "In a still frame, a park bench with a view of the lake"
+    ]
+  },
+  "732": {
+    "label": "nature29_water_scene18_vehicle52",
+    "concepts": [
+      [
+        "nature",
+        9
+      ],
+      [
+        "water_scene",
+        5
+      ],
+      [
+        "vehicle",
+        3
+      ]
+    ],
+    "prompts": [
+      "a laptop, frozen in time",
+      "an airplane taking off",
+      "In a still frame, in the vast desert, an oasis nestled among dunes, featuring tall palm trees and an air of serenity",
+      "In a still frame, in the vast desert, an oasis nestled among dunes, featuring tall palm trees and an air of serenity",
+      "A tranquil tableau of an apple"
+    ]
+  },
+  "748": {
+    "label": "outdoor_place23_architecture12_historic14",
+    "concepts": [
+      [
+        "outdoor_place",
+        7
+      ],
+      [
+        "architecture",
+        6
+      ],
+      [
+        "historic",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "A tranquil tableau of an ornate Victorian streetlamp standing on a cobblestone street corner, illuminating the empty night",
+      "A tranquil tableau of alley",
+      "A tranquil tableau of an ornate Victorian streetlamp standing on a cobblestone street corner, illuminating the empty night",
+      "A tranquil tableau of an ornate Victorian streetlamp standing on a cobblestone street corner, illuminating the empty night"
+    ]
+  },
+  "760": {
+    "label": "vehicle53_flying3_outdoor_place24",
+    "concepts": [
+      [
+        "vehicle",
+        9
+      ],
+      [
+        "flying",
+        4
+      ],
+      [
+        "outdoor_place",
+        3
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "a bus accelerating to gain speed",
+      "an airplane landing smoothly on a runway",
+      "an airplane accelerating to gain speed",
+      "a bird flying over a snowy forest"
+    ]
+  },
+  "761": {
+    "label": "nature30_historic15_ceramic1",
+    "concepts": [
+      [
+        "nature",
+        5
+      ],
+      [
+        "historic",
+        5
+      ],
+      [
+        "ceramic",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a beautiful, handcrafted ceramic bowl",
+      "A tranquil tableau of palace",
+      "a bicycle gliding through a snowy field",
+      "A tranquil tableau of the old red barn stood weathered and iconic against the backdrop of the countryside",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars"
+    ]
+  },
+  "762": {
+    "label": "animal34_vehicle54_person14",
+    "concepts": [
+      [
+        "animal",
+        6
+      ],
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "person",
+        3
+      ]
+    ],
+    "prompts": [
+      "a person playing guitar",
+      "an airplane landing smoothly on a runway",
+      "A tranquil tableau of the old red barn stood weathered and iconic against the backdrop of the countryside",
+      "a giraffe running to join a herd of its kind",
+      "a boat slowing down to stop"
+    ]
+  },
+  "765": {
+    "label": "person15_water_scene19_swimming4",
+    "concepts": [
+      [
+        "person",
+        6
+      ],
+      [
+        "water_scene",
+        5
+      ],
+      [
+        "swimming",
+        4
+      ]
+    ],
+    "prompts": [
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a person walking in the snowstorm",
+      "a person swimming in ocean"
+    ]
+  },
+  "778": {
+    "label": "historic16_object7_architecture13",
+    "concepts": [
+      [
+        "historic",
+        5
+      ],
+      [
+        "object",
+        5
+      ],
+      [
+        "architecture",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of palace",
+      "A tranquil tableau of an antique bowl",
+      "A tranquil tableau of an antique bowl",
+      "an airplane soaring through a clear blue sky",
+      "A tranquil tableau of an antique bowl"
+    ]
+  },
+  "789": {
+    "label": "animal35_scene_static5_running2",
+    "concepts": [
+      [
+        "animal",
+        12
+      ],
+      [
+        "scene_static",
+        4
+      ],
+      [
+        "running",
+        4
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "In a still frame, amidst the hushed ambiance of the traditional tea room, a meticulously arranged tea set awaited, with porcelain cups, a bamboo whisk",
+      "a cow running to join a herd of its kind",
+      "In a still frame, amidst the hushed ambiance of the traditional tea room, a meticulously arranged tea set awaited, with porcelain cups, a bamboo whisk",
+      "a giraffe running to join a herd of its kind"
+    ]
+  },
+  "793": {
+    "label": "nature31_outdoor_place25_architecture14",
+    "concepts": [
+      [
+        "nature",
+        6
+      ],
+      [
+        "outdoor_place",
+        5
+      ],
+      [
+        "architecture",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "In a still frame, a vintage gas lantern, adorned with intricate details, gracing a historic cobblestone square",
+      "A tranquil tableau of a picturesque barn was painted a warm shade of red and nestled in a picturesque meadow",
+      "A tranquil tableau of barn",
+      "A tranquil tableau of tower"
+    ]
+  },
+  "822": {
+    "label": "water_scene20_steel1_bars1",
+    "concepts": [
+      [
+        "water_scene",
+        6
+      ],
+      [
+        "steel",
+        2
+      ],
+      [
+        "bars",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "a motorcycle accelerating to gain speed",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "a bicycle accelerating to gain speed"
+    ]
+  },
+  "832": {
+    "label": "water_scene21_nature32_reflection1",
+    "concepts": [
+      [
+        "water_scene",
+        12
+      ],
+      [
+        "nature",
+        6
+      ],
+      [
+        "reflection",
+        6
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm"
+    ]
+  },
+  "839": {
+    "label": "vehicle55_accelerating21_animal36",
+    "concepts": [
+      [
+        "vehicle",
+        9
+      ],
+      [
+        "accelerating",
+        7
+      ],
+      [
+        "animal",
+        3
+      ]
+    ],
+    "prompts": [
+      "a bicycle accelerating to gain speed",
+      "a motorcycle accelerating to gain speed",
+      "a car accelerating to gain speed",
+      "a bus accelerating to gain speed",
+      "a motorcycle accelerating to gain speed"
+    ]
+  },
+  "842": {
+    "label": "person16_swimming5_water_scene22",
+    "concepts": [
+      [
+        "person",
+        3
+      ],
+      [
+        "swimming",
+        3
+      ],
+      [
+        "water_scene",
+        3
+      ]
+    ],
+    "prompts": [
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "A tranquil tableau of in the heart of Plaka, the neoclassical architecture of the old city harmonizes with the ancient ruins",
+      "A tranquil tableau of tower",
+      "a bear sniffing the air for scents of food"
+    ]
+  },
+  "868": {
+    "label": "indoor_place16_scene_static6_winter_scene10",
+    "concepts": [
+      [
+        "indoor_place",
+        7
+      ],
+      [
+        "scene_static",
+        5
+      ],
+      [
+        "winter_scene",
+        2
+      ]
+    ],
+    "prompts": [
+      "In a still frame, amidst the hushed ambiance of the traditional tea room, a meticulously arranged tea set awaited, with porcelain cups, a bamboo whisk",
+      "indoor gymnasium, frozen in time",
+      "In a still frame, a tranquil Japanese tea ceremony room, with tatami mats, a delicate tea set, and a bonsai tree in the corner",
+      "A tranquil tableau of kitchen",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars"
+    ]
+  },
+  "869": {
+    "label": "vehicle56_object8_steel2",
+    "concepts": [
+      [
+        "vehicle",
+        3
+      ],
+      [
+        "object",
+        3
+      ],
+      [
+        "steel",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "a bus accelerating to gain speed",
+      "A tranquil tableau of a bowl on the kitchen counter",
+      "a bicycle gliding through a snowy field",
+      "a bicycle slowing down to stop"
+    ]
+  },
+  "875": {
+    "label": "indoor_place17_object9_architecture15",
+    "concepts": [
+      [
+        "indoor_place",
+        4
+      ],
+      [
+        "object",
+        4
+      ],
+      [
+        "architecture",
+        3
+      ]
+    ],
+    "prompts": [
+      "indoor gymnasium, frozen in time",
+      "A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "A tranquil tableau of a cup",
+      "A tranquil tableau of bathroom"
+    ]
+  },
+  "891": {
+    "label": "vehicle57_accelerating22_turning2",
+    "concepts": [
+      [
+        "vehicle",
+        9
+      ],
+      [
+        "accelerating",
+        5
+      ],
+      [
+        "turning",
+        4
+      ]
+    ],
+    "prompts": [
+      "a truck accelerating to gain speed",
+      "an airplane soaring through a clear blue sky",
+      "a motorcycle turning a corner",
+      "a truck accelerating to gain speed",
+      "a motorcycle turning a corner"
+    ]
+  },
+  "893": {
+    "label": "architecture16_object10_decelerating11",
+    "concepts": [
+      [
+        "architecture",
+        3
+      ],
+      [
+        "object",
+        3
+      ],
+      [
+        "decelerating",
+        3
+      ]
+    ],
+    "prompts": [
+      "In a still frame, a pear",
+      "In a still frame, a pear",
+      "In a still frame, the ornate Victorian streetlamp stands solemnly, adorned with intricate ironwork and stained glass panels",
+      "In a still frame, phone booth",
+      "In a still frame, a stop sign"
+    ]
+  },
+  "896": {
+    "label": "animal37_outdoor_place26_architecture17",
+    "concepts": [
+      [
+        "animal",
+        4
+      ],
+      [
+        "outdoor_place",
+        3
+      ],
+      [
+        "architecture",
+        3
+      ]
+    ],
+    "prompts": [
+      "a train accelerating to gain speed",
+      "A tranquil tableau of in the serene courtyard, a centuries-old stone well stood as a symbol of a bygone era, its mossy stones bearing witness to the passage of time",
+      "A tranquil tableau of tower",
+      "a dog running happily",
+      "A tranquil tableau of in the heart of the Utah desert, a massive sandstone arch spanned the horizon"
+    ]
+  },
+  "919": {
+    "label": "water_scene23_food6_traffic6",
+    "concepts": [
+      [
+        "water_scene",
+        4
+      ],
+      [
+        "food",
+        3
+      ],
+      [
+        "traffic",
+        3
+      ]
+    ],
+    "prompts": [
+      "In a still frame, a pear",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "a laptop, frozen in time",
+      "a bus stuck in traffic during rush hour",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm"
+    ]
+  },
+  "937": {
+    "label": "water_scene24_nature33_reflection2",
+    "concepts": [
+      [
+        "water_scene",
+        10
+      ],
+      [
+        "nature",
+        4
+      ],
+      [
+        "reflection",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "a bird soaring gracefully in the sky",
+      "A tranquil tableau of a tranquil lakeside cabin nestled among tall pines, its reflection mirrored perfectly in the calm water",
+      "a bird soaring gracefully in the sky"
+    ]
+  },
+  "941": {
+    "label": "object11_outdoor_place27_architecture18",
+    "concepts": [
+      [
+        "object",
+        5
+      ],
+      [
+        "outdoor_place",
+        4
+      ],
+      [
+        "architecture",
+        4
+      ]
+    ],
+    "prompts": [
+      "In a still frame, in the heart of the old city, a row of ornate lantern-style streetlamps bathed the narrow alleyway in a warm, welcoming light",
+      "a dilapidated phone booth stood as a relic of a bygone era on the sidewalk, frozen in time",
+      "A tranquil tableau of palace",
+      "A tranquil tableau of bathroom",
+      "a train accelerating to gain speed"
+    ]
+  },
+  "946": {
+    "label": "outdoor_place28_nature34_architecture19",
+    "concepts": [
+      [
+        "outdoor_place",
+        6
+      ],
+      [
+        "nature",
+        5
+      ],
+      [
+        "architecture",
+        5
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "A tranquil tableau of restaurant",
+      "A tranquil tableau of an ornate Victorian streetlamp standing on a cobblestone street corner, illuminating the empty night",
+      "A tranquil tableau of at the edge of the Arabian Desert, the ancient city of Petra beckoned with its enigmatic rock-carved façades",
+      "A tranquil tableau of bar"
+    ]
+  },
+  "950": {
+    "label": "indoor_place18_nature35_object12",
+    "concepts": [
+      [
+        "indoor_place",
+        5
+      ],
+      [
+        "nature",
+        4
+      ],
+      [
+        "object",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of bar",
+      "A tranquil tableau of a cup",
+      "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently",
+      "a truck accelerating to gain speed",
+      "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently"
+    ]
+  },
+  "953": {
+    "label": "vehicle58_nature36_furniture11",
+    "concepts": [
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "nature",
+        3
+      ],
+      [
+        "furniture",
+        3
+      ]
+    ],
+    "prompts": [
+      "an airplane accelerating to gain speed",
+      "a bird flying over a snowy forest",
+      "an airplane taking off",
+      "A tranquil tableau of tower",
+      "A tranquil tableau of a wooden bench in the park"
+    ]
+  },
+  "968": {
+    "label": "nature37_water_scene25_scene_static7",
+    "concepts": [
+      [
+        "nature",
+        8
+      ],
+      [
+        "water_scene",
+        7
+      ],
+      [
+        "scene_static",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "static view on a desert scene with an oasis, palm trees, and a clear, calm pool of water",
+      "a person swimming in ocean",
+      "In a still frame, a tranquil Japanese tea ceremony room, with tatami mats, a delicate tea set, and a bonsai tree in the corner",
+      "a horse galloping across an open field"
+    ]
+  },
+  "973": {
+    "label": "nature38_water_scene26_historic17",
+    "concepts": [
+      [
+        "nature",
+        15
+      ],
+      [
+        "water_scene",
+        5
+      ],
+      [
+        "historic",
+        4
+      ]
+    ],
+    "prompts": [
+      "an airplane soaring through a clear blue sky",
+      "A tranquil tableau of in the heart of the Utah desert, a massive sandstone arch spanned the horizon",
+      "A tranquil tableau of in the heart of the Utah desert, a massive sandstone arch spanned the horizon",
+      "In a still frame, in the vast desert, an oasis nestled among dunes, featuring tall palm trees and an air of serenity",
+      "In a still frame, the Parthenon's majestic Doric columns stand in serene solitude atop the Acropolis, framed by the tranquil Athenian landscape"
+    ]
+  },
+  "982": {
+    "label": "animal38_nature39_outdoor_place29",
+    "concepts": [
+      [
+        "animal",
+        5
+      ],
+      [
+        "nature",
+        4
+      ],
+      [
+        "outdoor_place",
+        3
+      ]
+    ],
+    "prompts": [
+      "In a still frame, parking lot",
+      "A tranquil tableau of the jail cell was small and dimly lit, with cold, steel bars",
+      "indoor gymnasium, frozen in time",
+      "a horse galloping across an open field",
+      "A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour"
+    ]
+  },
+  "984": {
+    "label": "historic18_tranquility2_water_scene27",
+    "concepts": [
+      [
+        "historic",
+        5
+      ],
+      [
+        "tranquility",
+        2
+      ],
+      [
+        "water_scene",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of the Stonehenge presented itself as an enigmatic puzzle, each colossal stone meticulously placed against the backdrop of tranquility",
+      "an airplane soaring through a clear blue sky",
+      "a person swimming in ocean",
+      "a bird soaring gracefully in the sky",
+      "A tranquil tableau of tower"
+    ]
+  },
+  "986": {
+    "label": "water_scene28_nature40_reflection3",
+    "concepts": [
+      [
+        "water_scene",
+        10
+      ],
+      [
+        "nature",
+        5
+      ],
+      [
+        "reflection",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of in the serene courtyard, a centuries-old stone well stood as a symbol of a bygone era, its mossy stones bearing witness to the passage of time",
+      "a bear climbing a tree",
+      "A tranquil tableau of a tranquil lakeside cabin nestled among tall pines, its reflection mirrored perfectly in the calm water",
+      "a boat accelerating to gain speed"
+    ]
+  },
+  "1005": {
+    "label": "animal39_water_scene29_drinking2",
+    "concepts": [
+      [
+        "animal",
+        13
+      ],
+      [
+        "water_scene",
+        9
+      ],
+      [
+        "drinking",
+        6
+      ]
+    ],
+    "prompts": [
+      "an elephant running to join a herd of its kind",
+      "a bear hunting for prey",
+      "an elephant running to join a herd of its kind",
+      "a zebra running to join a herd of its kind",
+      "In a still frame, within the desolate desert, an oasis unfolded, characterized by the stoic presence of palm trees and a motionless, glassy pool of water"
+    ]
+  },
+  "1015": {
+    "label": "indoor_place19_object13_winter_scene11",
+    "concepts": [
+      [
+        "indoor_place",
+        4
+      ],
+      [
+        "object",
+        3
+      ],
+      [
+        "winter_scene",
+        3
+      ]
+    ],
+    "prompts": [
+      "a person swimming in ocean",
+      "a laptop, frozen in time",
+      "a person walking in the snowstorm",
+      "A tranquil tableau of indoor library",
+      "a boat accelerating to gain speed"
+    ]
+  },
+  "1019": {
+    "label": "outdoor_place30_historic19_nature41",
+    "concepts": [
+      [
+        "outdoor_place",
+        5
+      ],
+      [
+        "historic",
+        4
+      ],
+      [
+        "nature",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of in the corner of the minimalist tea room, a bonsai tree added a touch of nature's beauty to the otherwise simple and elegant space",
+      "A tranquil tableau of a bunch of grapes",
+      "In a still frame, amidst the cobblestone streets, an Art Nouveau lamppost stood tall",
+      "A tranquil tableau of the Stonehenge presented itself as an enigmatic puzzle, each colossal stone meticulously placed against the backdrop of tranquility",
+      "A tranquil tableau of a bunch of grapes"
+    ]
+  },
+  "1023": {
+    "label": "vehicle59_animal40_outdoor_place31",
+    "concepts": [
+      [
+        "vehicle",
+        6
+      ],
+      [
+        "animal",
+        5
+      ],
+      [
+        "outdoor_place",
+        4
+      ]
+    ],
+    "prompts": [
+      "a train accelerating to gain speed",
+      "a person swimming in ocean",
+      "a bear catching a salmon in its powerful jaws",
+      "a bicycle gliding through a snowy field",
+      "a motorcycle cruising along a coastal highway"
+    ]
+  },
+  "1058": {
+    "label": "animal41_running3_nature42",
+    "concepts": [
+      [
+        "animal",
+        12
+      ],
+      [
+        "running",
+        5
+      ],
+      [
+        "nature",
+        3
+      ]
+    ],
+    "prompts": [
+      "a dog running happily",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "a motorcycle accelerating to gain speed",
+      "a dog running happily",
+      "static view on a desert scene with an oasis, palm trees, and a clear, calm pool of water"
+    ]
+  },
+  "1085": {
+    "label": "water_scene30_nature43_indoor_place20",
+    "concepts": [
+      [
+        "water_scene",
+        8
+      ],
+      [
+        "nature",
+        7
+      ],
+      [
+        "indoor_place",
+        5
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "In a still frame, amidst the cobblestone streets, an Art Nouveau lamppost stood tall",
+      "A tranquil tableau of beside a tranquil pond, a weeping willow tree draped its branches gracefully over the water's surface, creating a serene tableau of reflection and calm",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves"
+    ]
+  },
+  "1098": {
+    "label": "indoor_place21_scene_static8_nature44",
+    "concepts": [
+      [
+        "indoor_place",
+        11
+      ],
+      [
+        "scene_static",
+        3
+      ],
+      [
+        "nature",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of indoor library",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "A tranquil tableau of bar",
+      "A tranquil tableau of indoor library",
+      "In a still frame, a tranquil Japanese tea ceremony room, with tatami mats, a delicate tea set, and a bonsai tree in the corner"
+    ]
+  },
+  "1155": {
+    "label": "animal42_vehicle60_indoor_place22",
+    "concepts": [
+      [
+        "animal",
+        4
+      ],
+      [
+        "vehicle",
+        3
+      ],
+      [
+        "indoor_place",
+        3
+      ]
+    ],
+    "prompts": [
+      "a horse taking a peaceful walk",
+      "a bus accelerating to gain speed",
+      "a car accelerating to gain speed",
+      "a bird building a nest from twigs and leaves",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves"
+    ]
+  },
+  "1231": {
+    "label": "animal43_water_scene31_drinking3",
+    "concepts": [
+      [
+        "animal",
+        9
+      ],
+      [
+        "water_scene",
+        3
+      ],
+      [
+        "drinking",
+        2
+      ]
+    ],
+    "prompts": [
+      "a horse bending down to drink water from a river",
+      "a bicycle accelerating to gain speed",
+      "a bird soaring gracefully in the sky",
+      "a person playing guitar",
+      "an elephant spraying itself with water using its trunk to cool down"
+    ]
+  },
+  "1235": {
+    "label": "animal44_turning3_food7",
+    "concepts": [
+      [
+        "animal",
+        5
+      ],
+      [
+        "turning",
+        4
+      ],
+      [
+        "food",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of an apple",
+      "a dog playing in park",
+      "a bird flying over a snowy forest",
+      "a person eating a burger",
+      "a train accelerating to gain speed"
+    ]
+  },
+  "1289": {
+    "label": "indoor_place23_vehicle61_animal45",
+    "concepts": [
+      [
+        "indoor_place",
+        6
+      ],
+      [
+        "vehicle",
+        3
+      ],
+      [
+        "animal",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of indoor library",
+      "a dog running happily",
+      "a bicycle accelerating to gain speed",
+      "A tranquil tableau of indoor library",
+      "A tranquil tableau of a cup"
+    ]
+  },
+  "1474": {
+    "label": "animal46_water_scene32_person17",
+    "concepts": [
+      [
+        "animal",
+        5
+      ],
+      [
+        "water_scene",
+        5
+      ],
+      [
+        "person",
+        4
+      ]
+    ],
+    "prompts": [
+      "a bird soaring gracefully in the sky",
+      "a person swimming in ocean",
+      "a cat grooming itself meticulously with its tongue",
+      "a car accelerating to gain speed",
+      "a zebra running to join a herd of its kind"
+    ]
+  },
+  "1554": {
+    "label": "indoor_place24_estate5_shelves4",
+    "concepts": [
+      [
+        "indoor_place",
+        8
+      ],
+      [
+        "estate",
+        4
+      ],
+      [
+        "shelves",
+        4
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "a dog running happily",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves",
+      "a person playing guitar"
+    ]
+  },
+  "1558": {
+    "label": "indoor_place25_estate6_shelves5",
+    "concepts": [
+      [
+        "indoor_place",
+        12
+      ],
+      [
+        "estate",
+        2
+      ],
+      [
+        "shelves",
+        2
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of indoor library",
+      "a train accelerating to gain speed",
+      "A tranquil tableau of indoor library",
+      "A tranquil tableau of indoor library",
+      "A tranquil tableau of indoor library"
+    ]
+  },
+  "1630": {
+    "label": "nature45_animal47_vehicle62",
+    "concepts": [
+      [
+        "nature",
+        5
+      ],
+      [
+        "animal",
+        4
+      ],
+      [
+        "vehicle",
+        3
+      ]
+    ],
+    "prompts": [
+      "a bicycle accelerating to gain speed",
+      "a zebra running to join a herd of its kind",
+      "a person washing the dishes",
+      "A tranquil tableau of a beautiful wrought-iron bench surrounded by blooming flowers",
+      "a bicycle leaning against a tree"
+    ]
+  },
+  "1634": {
+    "label": "playing5_person18_traffic7",
+    "concepts": [
+      [
+        "playing",
+        4
+      ],
+      [
+        "person",
+        3
+      ],
+      [
+        "traffic",
+        3
+      ]
+    ],
+    "prompts": [
+      "In a still frame, amidst the hushed ambiance of the traditional tea room, a meticulously arranged tea set awaited, with porcelain cups, a bamboo whisk",
+      "a person playing guitar",
+      "a car stuck in traffic during rush hour",
+      "a person washing the dishes",
+      "In a still frame, a stop sign"
+    ]
+  },
+  "1700": {
+    "label": "animal48_vehicle63_running4",
+    "concepts": [
+      [
+        "animal",
+        4
+      ],
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "running",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bird soaring gracefully in the sky",
+      "a dog running happily",
+      "a bicycle accelerating to gain speed",
+      "a bird soaring gracefully in the sky",
+      "a person swimming in ocean"
+    ]
+  },
+  "1708": {
+    "label": "vehicle64_animal49_accelerating23",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "animal",
+        3
+      ],
+      [
+        "accelerating",
+        2
+      ]
+    ],
+    "prompts": [
+      "a bird soaring gracefully in the sky",
+      "an airplane soaring through a clear blue sky",
+      "a train accelerating to gain speed",
+      "an airplane soaring through a clear blue sky",
+      "a person swimming in ocean"
+    ]
+  },
+  "1778": {
+    "label": "person19_swimming6_water_scene33",
+    "concepts": [
+      [
+        "person",
+        4
+      ],
+      [
+        "swimming",
+        3
+      ],
+      [
+        "water_scene",
+        3
+      ]
+    ],
+    "prompts": [
+      "a person swimming in ocean",
+      "a person swimming in ocean",
+      "a person washing the dishes",
+      "a bird soaring gracefully in the sky",
+      "A tranquil tableau of a country estate's library featured elegant wooden shelves"
+    ]
+  },
+  "1787": {
+    "label": "traffic8_washing1_outdoor_place32",
+    "concepts": [
+      [
+        "traffic",
+        6
+      ],
+      [
+        "washing",
+        4
+      ],
+      [
+        "outdoor_place",
+        4
+      ]
+    ],
+    "prompts": [
+      "a person playing guitar",
+      "a dog running happily",
+      "a dog running happily",
+      "a person washing the dishes",
+      "a person washing the dishes"
+    ]
+  },
+  "1789": {
+    "label": "food8_turning4_nature46",
+    "concepts": [
+      [
+        "food",
+        4
+      ],
+      [
+        "turning",
+        4
+      ],
+      [
+        "nature",
+        3
+      ]
+    ],
+    "prompts": [
+      "A tranquil tableau of a peaceful orchid garden showcased a variety of delicate blooms",
+      "In a still frame, amidst the hushed ambiance of the traditional tea room, a meticulously arranged tea set awaited, with porcelain cups, a bamboo whisk",
+      "In a still frame, a pear",
+      "a truck turning a corner",
+      "A tranquil tableau of a bunch of grapes"
+    ]
+  },
+  "1790": {
+    "label": "vehicle65_traffic9_accelerating24",
+    "concepts": [
+      [
+        "vehicle",
+        7
+      ],
+      [
+        "traffic",
+        6
+      ],
+      [
+        "accelerating",
+        3
+      ]
+    ],
+    "prompts": [
+      "a cat grooming itself meticulously with its tongue",
+      "a person playing guitar",
+      "a car stuck in traffic during rush hour",
+      "a car stuck in traffic during rush hour",
+      "a bus turning a corner"
+    ]
+  },
+  "1794": {
+    "label": "vehicle66_turning5_indoor_place26",
+    "concepts": [
+      [
+        "vehicle",
+        5
+      ],
+      [
+        "turning",
+        5
+      ],
+      [
+        "indoor_place",
+        3
+      ]
+    ],
+    "prompts": [
+      "a dog running happily",
+      "a person washing the dishes",
+      "a car turning a corner",
+      "a bicycle slowing down to stop",
+      "indoor gymnasium, frozen in time"
+    ]
+  },
+  "1847": {
+    "label": "furniture12_nature47_animal50",
+    "concepts": [
+      [
+        "furniture",
+        4
+      ],
+      [
+        "nature",
+        4
+      ],
+      [
+        "animal",
+        3
+      ]
+    ],
+    "prompts": [
+      "a cat running happily",
+      "a horse taking a peaceful walk",
+      "a boat sailing smoothly on a calm lake",
+      "A tranquil tableau of a bench",
+      "A tranquil tableau of a bench"
+    ]
+  },
+  "1909": {
+    "label": "playing6_turning6_historic20",
+    "concepts": [
+      [
+        "playing",
+        4
+      ],
+      [
+        "turning",
+        4
+      ],
+      [
+        "historic",
+        4
+      ]
+    ],
+    "prompts": [
+      "a person playing guitar",
+      "a truck turning a corner",
+      "A tranquil tableau of the Stonehenge presented itself as an enigmatic puzzle, each colossal stone meticulously placed against the backdrop of tranquility",
+      "In a still frame, amidst the hushed ambiance of the traditional tea room, a meticulously arranged tea set awaited, with porcelain cups, a bamboo whisk",
+      "In a still frame, a pear"
+    ]
+  },
+  "1946": {
+    "label": "animal51_person20_washing2",
+    "concepts": [
+      [
+        "animal",
+        4
+      ],
+      [
+        "person",
+        4
+      ],
+      [
+        "washing",
+        4
+      ]
+    ],
+    "prompts": [
+      "a dog running happily",
+      "a dog running happily",
+      "a person washing the dishes",
+      "a train speeding down the tracks",
+      "a person washing the dishes"
+    ]
+  },
+  "1952": {
+    "label": "animal52_historic21_playing7",
+    "concepts": [
+      [
+        "animal",
+        6
+      ],
+      [
+        "historic",
+        3
+      ],
+      [
+        "playing",
+        2
+      ]
+    ],
+    "prompts": [
+      "a person playing guitar",
+      "a cat grooming itself meticulously with its tongue",
+      "a train accelerating to gain speed",
+      "a dog running happily",
+      "a horse taking a peaceful walk"
+    ]
+  },
+  "2002": {
+    "label": "animal53_vehicle67_accelerating25",
+    "concepts": [
+      [
+        "animal",
+        8
+      ],
+      [
+        "vehicle",
+        4
+      ],
+      [
+        "accelerating",
+        3
+      ]
+    ],
+    "prompts": [
+      "a motorcycle accelerating to gain speed",
+      "a truck turning a corner",
+      "a dog running happily",
+      "a train accelerating to gain speed",
+      "a cow running to join a herd of its kind"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "dimension": "dynamics_degree",
+  "feature_version": "v3",
+  "feature_desc": "mean+temporal_diff (2048d)",
+  "best_mode": "alpha_gamma",
+  "best_ratio": 0.6,
+  "best_percentile": null,
+  "best_alpha": 0.9,
+  "best_gamma": 0.4,
+  "n_train": 1168,
+  "n_test": 272,
+  "n_features": 2047,
+  "n_rules": 38,
+  "accuracy": 0.7831,
+  "macro_f1": 0.6299,
+  "good_recall": 0.413,
+  "poor_recall": 0.8584,
+  "good_prec": 0.3725,
+  "poor_prec": 0.8778
+}

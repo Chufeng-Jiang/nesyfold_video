@@ -1,0 +1,17 @@
+video_path,ms_label,sc_label,dd_label,f594_value,thr_ms,thr_sc,ms_state,sc_state,margin
+cogvideo/subject_consistency/a bus stuck in traffic during rush hour-1.gif,good,poor,poor,-0.036395035684108734,-0.01744244247674942,-0.05288275331258774,inactive,active,0.016487717628479004
+cogvideo/subject_consistency/a zebra running to join a herd of its kind-1.gif,good,poor,poor,-0.03975176811218262,-0.01744244247674942,-0.05288275331258774,inactive,active,0.01313098520040512
+cogvideo/subject_consistency/a giraffe running to join a herd of its kind-2.gif,good,poor,poor,-0.028324194252490997,-0.01744244247674942,-0.05288275331258774,inactive,active,0.010881751775741577
+videocrafter/subject_consistency/a bicycle accelerating to gain speed-0.mp4,good,poor,poor,-0.043343182653188705,-0.01744244247674942,-0.05288275331258774,inactive,active,0.009539570659399033
+videocrafter/subject_consistency/a motorcycle turning a corner-1.mp4,good,poor,poor,-0.043841779232025146,-0.01744244247674942,-0.05288275331258774,inactive,active,0.009040974080562592
+modelscope/subject_consistency/a motorcycle cruising along a coastal highway-3.mp4,good,poor,poor,-0.043859802186489105,-0.01744244247674942,-0.05288275331258774,inactive,active,0.009022951126098633
+lavie/subject_consistency/a truck slowing down to stop-0.mp4,good,poor,good,-0.0261619184166193,-0.01744244247674942,-0.05288275331258774,inactive,active,0.00871947593986988
+lavie/subject_consistency/an elephant running to join a herd of its kind-0.mp4,good,poor,poor,-0.02583991177380085,-0.01744244247674942,-0.05288275331258774,inactive,active,0.00839746929705143
+cogvideo/subject_consistency/a horse bending down to drink water from a river-0.gif,good,poor,poor,-0.04457324743270874,-0.01744244247674942,-0.05288275331258774,inactive,active,0.008309505879878998
+cogvideo/subject_consistency/a bus stuck in traffic during rush hour-3.gif,good,poor,poor,-0.022721964865922928,-0.01744244247674942,-0.05288275331258774,inactive,active,0.005279522389173508
+lavie/subject_consistency/a person giving a presentation to a room full of colleagues-4.mp4,good,poor,good,-0.02228946052491665,-0.01744244247674942,-0.05288275331258774,inactive,active,0.004847018048167229
+lavie/subject_consistency/a truck turning a corner-4.mp4,good,poor,poor,-0.02140394039452076,-0.01744244247674942,-0.05288275331258774,inactive,active,0.003961497917771339
+modelscope/subject_consistency/a bird flying over a snowy forest-1.mp4,good,poor,poor,-0.05086066573858261,-0.01744244247674942,-0.05288275331258774,inactive,active,0.002022087574005127
+lavie/subject_consistency/a truck slowing down to stop-4.mp4,good,poor,poor,-0.01869010180234909,-0.01744244247674942,-0.05288275331258774,inactive,active,0.0012476593255996704
+lavie/subject_consistency/a sheep taking a peaceful walk-1.mp4,good,poor,poor,-0.052265144884586334,-0.01744244247674942,-0.05288275331258774,inactive,active,0.0006176084280014038
+modelscope/subject_consistency/a car accelerating to gain speed-4.mp4,good,poor,poor,-0.017873432487249374,-0.01744244247674942,-0.05288275331258774,inactive,active,0.0004309900104999542

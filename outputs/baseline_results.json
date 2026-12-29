@@ -1,0 +1,134 @@
+{
+  "motion_smoothness": {
+    "Majority Class": {
+      "accuracy": 0.761,
+      "macro_f1": 0.4322,
+      "good_recall": 0.0,
+      "poor_recall": 1.0
+    },
+    "Logistic Regression": {
+      "accuracy": 0.6691,
+      "macro_f1": 0.615,
+      "good_recall": 0.6154,
+      "poor_recall": 0.686
+    },
+    "Random Forest": {
+      "accuracy": 0.7353,
+      "macro_f1": 0.6005,
+      "good_recall": 0.3231,
+      "poor_recall": 0.8647
+    },
+    "MLP": {
+      "accuracy": 0.761,
+      "macro_f1": 0.6798,
+      "good_recall": 0.5385,
+      "poor_recall": 0.8309
+    },
+    "NeSyFOLD-Video (ours)": {
+      "accuracy": 0.75,
+      "macro_f1": 0.6817,
+      "good_recall": 0.6,
+      "poor_recall": 0.7971,
+      "n_rules": 60
+    }
+  },
+  "subject_consistency": {
+    "Majority Class": {
+      "accuracy": 0.6213,
+      "macro_f1": 0.3832,
+      "good_recall": 0.0,
+      "poor_recall": 1.0
+    },
+    "Logistic Regression": {
+      "accuracy": 0.6544,
+      "macro_f1": 0.6442,
+      "good_recall": 0.6408,
+      "poor_recall": 0.6627
+    },
+    "Random Forest": {
+      "accuracy": 0.6691,
+      "macro_f1": 0.6484,
+      "good_recall": 0.5631,
+      "poor_recall": 0.7337
+    },
+    "MLP": {
+      "accuracy": 0.6544,
+      "macro_f1": 0.6413,
+      "good_recall": 0.6117,
+      "poor_recall": 0.6805
+    },
+    "NeSyFOLD-Video (ours)": {
+      "accuracy": 0.7096,
+      "macro_f1": 0.6931,
+      "good_recall": 0.6311,
+      "poor_recall": 0.7574,
+      "n_rules": 77
+    }
+  },
+  "dynamics_degree": {
+    "Majority Class": {
+      "accuracy": 0.8309,
+      "macro_f1": 0.4538,
+      "good_recall": 0.0,
+      "poor_recall": 1.0
+    },
+    "Logistic Regression": {
+      "accuracy": 0.7463,
+      "macro_f1": 0.5805,
+      "good_recall": 0.3478,
+      "poor_recall": 0.8274
+    },
+    "Random Forest": {
+      "accuracy": 0.8235,
+      "macro_f1": 0.5066,
+      "good_recall": 0.0652,
+      "poor_recall": 0.9779
+    },
+    "MLP": {
+      "accuracy": 0.8162,
+      "macro_f1": 0.5573,
+      "good_recall": 0.1522,
+      "poor_recall": 0.9513
+    },
+    "NeSyFOLD-Video (ours)": {
+      "accuracy": 0.7831,
+      "macro_f1": 0.6299,
+      "good_recall": 0.413,
+      "poor_recall": 0.8584,
+      "n_rules": 38
+    }
+  },
+  "temporal_flickering": {
+    "Majority Class": {
+      "accuracy": 0.5918,
+      "macro_f1": 0.3718,
+      "good_recall": 0.0,
+      "poor_recall": 1.0
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8101,
+      "macro_f1": 0.804,
+      "good_recall": 0.7752,
+      "poor_recall": 0.8342
+    },
+    "Random Forest": {
+      "accuracy": 0.8354,
+      "macro_f1": 0.8301,
+      "good_recall": 0.8062,
+      "poor_recall": 0.8556
+    },
+    "MLP": {
+      "accuracy": 0.8513,
+      "macro_f1": 0.8459,
+      "good_recall": 0.814,
+      "poor_recall": 0.877
+    },
+    "NeSyFOLD-Video (ours)": {
+      "accuracy": 0.807,
+      "macro_f1": 0.803,
+      "good_recall": 0.814,
+      "poor_recall": 0.8021,
+      "n_rules": 59
+    }
+  }
+}

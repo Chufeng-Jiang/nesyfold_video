@@ -1,0 +1,13 @@
+video_path,ms_label,sc_label,dd_label,f138_value,thr_ms,thr_sc,ms_state,sc_state,margin
+lavie/subject_consistency/a sheep bending down to drink water from a river-2.mp4,good,poor,poor,-0.007241321727633476,0.00554065965116024,-0.015626519918441772,inactive,active,0.008385198190808296
+cogvideo/subject_consistency/an airplane accelerating to gain speed-1.gif,good,poor,poor,-0.008207274600863457,0.00554065965116024,-0.015626519918441772,inactive,active,0.007419245317578316
+lavie/subject_consistency/a dog running happily-3.mp4,good,poor,poor,-0.00178296968806535,0.00554065965116024,-0.015626519918441772,inactive,active,0.00732362933922559
+modelscope/subject_consistency/a truck accelerating to gain speed-0.mp4,good,poor,poor,-0.008683118969202042,0.00554065965116024,-0.015626519918441772,inactive,active,0.006943400949239731
+modelscope/subject_consistency/a train crossing over a tall bridge-1.mp4,good,poor,poor,-0.0012539433082565665,0.00554065965116024,-0.015626519918441772,inactive,active,0.006794602959416807
+cogvideo/subject_consistency/a zebra running to join a herd of its kind-1.gif,good,poor,poor,-0.0011347437975928187,0.00554065965116024,-0.015626519918441772,inactive,active,0.006675403448753059
+modelscope/subject_consistency/a horse galloping across an open field-2.mp4,good,poor,poor,-0.0009499207371845841,0.00554065965116024,-0.015626519918441772,inactive,active,0.006490580388344824
+modelscope/subject_consistency/a horse taking a peaceful walk-4.mp4,good,poor,poor,-0.012110453099012375,0.00554065965116024,-0.015626519918441772,inactive,active,0.0035160668194293976
+modelscope/subject_consistency/a bicycle slowing down to stop-0.mp4,good,poor,good,0.0030007725581526756,0.00554065965116024,-0.015626519918441772,inactive,active,0.0025398870930075645
+modelscope/subject_consistency/an airplane soaring through a clear blue sky-2.mp4,good,poor,poor,0.003306235419586301,0.00554065965116024,-0.015626519918441772,inactive,active,0.0022344242315739393
+cogvideo/subject_consistency/an elephant spraying itself with water using its trunk to cool down-2.gif,good,poor,poor,-0.0134892538189888,0.00554065965116024,-0.015626519918441772,inactive,active,0.0021372660994529724
+lavie/subject_consistency/a cat running happily-2.mp4,good,poor,poor,-0.015430637635290623,0.00554065965116024,-0.015626519918441772,inactive,active,0.00019588228315114975
